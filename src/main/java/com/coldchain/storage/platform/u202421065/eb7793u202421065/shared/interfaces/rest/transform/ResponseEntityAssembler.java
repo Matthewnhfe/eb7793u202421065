@@ -1,7 +1,7 @@
 package com.coldchain.storage.platform.u202421065.eb7793u202421065.shared.interfaces.rest.transform;
 
-import com.exam.platform.shared.application.result.ApplicationError;
-import com.exam.platform.shared.application.result.Result;
+import com.coldchain.storage.platform.u202421065.eb7793u202421065.shared.application.result.ApplicationError;
+import com.coldchain.storage.platform.u202421065.eb7793u202421065.shared.application.result.Result;
 import org.jspecify.annotations.NullMarked;
 import org.springframework.http.HttpStatusCode;
 import org.springframework.http.ResponseEntity;

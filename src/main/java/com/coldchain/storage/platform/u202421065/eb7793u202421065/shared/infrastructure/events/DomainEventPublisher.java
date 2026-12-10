@@ -1,6 +1,6 @@
 package com.coldchain.storage.platform.u202421065.eb7793u202421065.shared.infrastructure.events;
 
-import com.exam.platform.shared.domain.model.aggregates.AbstractDomainAggregateRoot;
+import com.coldchain.storage.platform.u202421065.eb7793u202421065.shared.domain.model.aggregates.AbstractDomainAggregateRoot;
 import org.jspecify.annotations.NullMarked;
 import org.jspecify.annotations.Nullable;
 import org.springframework.context.ApplicationEventPublisher;

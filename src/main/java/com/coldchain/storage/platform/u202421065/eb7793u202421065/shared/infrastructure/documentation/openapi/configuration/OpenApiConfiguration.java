@@ -16,7 +16,7 @@ import java.util.List;
 @Configuration
 public class OpenApiConfiguration {
 
-    @Value("${spring.application.name:Exam Base Platform}")
+    @Value("${spring.application.name:ColdChain Storage Platform}")
     private String applicationName;
 
     @Value("${documentation.application.description:RESTful API built with DDD, CQRS, and Spring Boot}")
