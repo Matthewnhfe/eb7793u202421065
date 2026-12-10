@@ -11,12 +11,12 @@ import org.springframework.context.annotation.Configuration;
 import java.util.List;
 
 /**
- * Configures the OpenAPI specification exposed by Swagger UI and Scalar.
+ * Configures the OpenAPI specification exposed by Swagger UI.
  */
 @Configuration
 public class OpenApiConfiguration {
 
-    @Value("${spring.application.name:Exam Base Platform}")
+    @Value("${spring.application.name:ColdChain Storage Platform}")
     private String applicationName;
 
     @Value("${documentation.application.description:RESTful API built with DDD, CQRS, and Spring Boot}")

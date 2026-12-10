@@ -1,7 +1,7 @@
 package com.coldchain.storage.platform.u202421065.eb7793u202421065.shared.interfaces.rest;
 
-import com.exam.platform.shared.application.result.ApplicationError;
-import com.exam.platform.shared.interfaces.rest.transform.ProblemDetailFromApplicationErrorAssembler;
+import com.coldchain.storage.platform.u202421065.eb7793u202421065.shared.application.result.ApplicationError;
+import com.coldchain.storage.platform.u202421065.eb7793u202421065.shared.interfaces.rest.transform.ProblemDetailFromApplicationErrorAssembler;
 import jakarta.validation.ConstraintViolationException;
 import org.jspecify.annotations.NullMarked;
 import org.springframework.context.i18n.LocaleContextHolder;
@@ -11,6 +11,7 @@ import org.springframework.http.HttpStatus;
 import org.springframework.http.ProblemDetail;
 import org.springframework.http.ResponseEntity;
 import org.springframework.http.converter.HttpMessageNotReadableException;
+import org.springframework.web.HttpRequestMethodNotSupportedException;
 import org.springframework.web.bind.MethodArgumentNotValidException;
 import org.springframework.web.bind.annotation.ExceptionHandler;
 import org.springframework.web.bind.annotation.RestControllerAdvice;
@@ -177,6 +178,21 @@ public class GlobalExceptionHandler {
                 ex.getMostSpecificCause().getMessage()
         );
         return ProblemDetailFromApplicationErrorAssembler.toResponseFromApplicationError(applicationError);
+    }
+
+    /**
+     * Handles unsupported HTTP methods on existing endpoints.
+     *
+     * @param ex the method not supported exception
+     * @return HTTP 405 Method Not Allowed ProblemDetail response
+     */
+    @ExceptionHandler(HttpRequestMethodNotSupportedException.class)
+    public ResponseEntity<ProblemDetail> handleMethodNotSupported(HttpRequestMethodNotSupportedException ex) {
+        var problemDetail = ProblemDetail.forStatusAndDetail(
+                HttpStatus.METHOD_NOT_ALLOWED,
+                ex.getMessage() != null ? ex.getMessage() : "HTTP method not supported"
+        );
+        return ResponseEntity.status(HttpStatus.METHOD_NOT_ALLOWED).body(problemDetail);
     }
 
     /**

@@ -13,8 +13,8 @@ import java.util.Locale;
  *
  * <p>Examples:</p>
  * <ul>
- *     <li>Table {@code ChargingStation} or {@code ChargingStationPersistenceEntity} &rarr; {@code charging_stations}</li>
- *     <li>Column {@code availableEnergyAmount} &rarr; {@code available_energy_amount}</li>
+ *     <li>Table {@code ColdRoom} or {@code ColdRoomPersistenceEntity} &rarr; {@code cold_rooms}</li>
+ *     <li>Column {@code availableCapacityAmount} &rarr; {@code available_capacity_amount}</li>
  * </ul>
  */
 public class SnakeCaseWithPluralizedTablePhysicalNamingStrategy implements PhysicalNamingStrategy {

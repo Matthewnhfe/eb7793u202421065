@@ -1,7 +1,1 @@
-/**
- * Shared domain value objects.
- *
- * <p>Place immutable Java {@code record} value objects that are shared across
- * multiple bounded contexts (for example {@code Money} or {@code Energy}) in this package.</p>
- */
-package com.exam.platform.shared.domain.model.valueobjects;
+* text=auto

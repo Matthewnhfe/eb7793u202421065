@@ -1,5 +1,7 @@
 package com.coldchain.storage.platform.u202421065.eb7793u202421065.shared.application.result;
 
+import org.jspecify.annotations.NullMarked;
+
 import java.util.Optional;
 import java.util.function.Function;
 
