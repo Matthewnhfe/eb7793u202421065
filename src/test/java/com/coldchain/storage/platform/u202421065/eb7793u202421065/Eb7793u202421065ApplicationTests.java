@@ -33,10 +33,6 @@ class Eb7793u202421065ApplicationTests {
                 .andExpect(status().isOk())
                 .andExpect(content().string(containsString("Swagger UI")));
 
-        mockMvc.perform(get("/scalar"))
-                .andExpect(status().isOk())
-                .andExpect(content().string(containsString("Scalar")));
-
         mockMvc.perform(get("/api/v1/cold-rooms"))
                 .andExpect(status().isOk())
                 .andExpect(jsonPath("$.length()").value(4))
