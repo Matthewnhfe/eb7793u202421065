@@ -1,4 +1,7 @@
-package com.exam.platform.shared.application.result;
+package com.coldchain.storage.platform.u202421065.eb7793u202421065.shared.application.result;
+
+import org.jspecify.annotations.NullMarked;
+import org.jspecify.annotations.Nullable;
 
 import org.jspecify.annotations.NullMarked;
 import org.jspecify.annotations.Nullable;
